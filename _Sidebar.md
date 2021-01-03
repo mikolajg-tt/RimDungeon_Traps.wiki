@@ -1,6 +1,8 @@
+# My menu
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
 
-# Trap Properties
-<ul>
-    <li><a href="https://github.com/miki4920/RimDungeon_Traps/wiki/numberOfAttacks">numberOfAttacks</a></li>
-    <li>Sub-page two</li>
-</ul>
+[home]: https://github.com/myproject/wiki/Home
+[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[usermanual]: https://github.com/myproject/wiki/User-manual
