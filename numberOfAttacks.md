@@ -1,0 +1,2 @@
+### numberOfAttacks
+Number of attacks determines the chance of a trap to kill. Normally, a default Rimworld trap divides its damage by 5, and applies it 5 times. The higher the number of attacks, the more spread out the damage will be across all parts. A single attack trap is very likely to kill, or at least down a pawn in a single hit.
