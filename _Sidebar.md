@@ -9,5 +9,7 @@
 * [rearmable](https://github.com/miki4920/RimDungeon_Traps/wiki/rearmable)
 * [trapUnarmedGraphicData](https://github.com/miki4920/RimDungeon_Traps/wiki/trapUnarmedGraphicData)
 * [slows](https://github.com/miki4920/RimDungeon_Traps/wiki/slows)
+* [addHediffChance](https://github.com/miki4920/RimDungeon_Traps/wiki/addHediffChance)
+* [hediffToAdd](https://github.com/miki4920/RimDungeon_Traps/wiki/hediffToAdd)
 
 [home]: https://github.com/miki4920/RimDungeon_Traps/wiki/
