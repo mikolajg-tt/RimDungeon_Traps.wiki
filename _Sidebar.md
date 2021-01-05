@@ -12,4 +12,7 @@
 * [addHediffChance](https://github.com/miki4920/RimDungeon_Traps/wiki/addHediffChance)
 * [hediffToAdd](https://github.com/miki4920/RimDungeon_Traps/wiki/hediffToAdd)
 
+# Traps
+* [Caltrops](https://github.com/miki4920/RimDungeon_Traps/wiki/Caltrops)
+
 [home]: https://github.com/miki4920/RimDungeon_Traps/wiki/
