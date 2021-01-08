@@ -1,1 +1,2 @@
-Welcome to the RimDungeon_Traps wiki!
+### RimDungeon Traps
+Welcome to the RimDungeon Traps wiki! Here you shall Learn about all traps currently in the mod, and their properties.
